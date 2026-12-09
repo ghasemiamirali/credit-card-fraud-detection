@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+.ipynb_checkpoints/
+
+.venv/
+venv/
+
+.vscode/
+
+.DS_Store
+
+data/creditcard.csv
